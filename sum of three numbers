@@ -1,0 +1,43 @@
+def get_number(prompt):
+    """Safely get a float number from user input."""
+    while True:
+        try:
+            return float(input(prompt))
+        except ValueError:
+            print("Invalid input. Please enter a numeric value.")
+
+def main():
+    print("=== Sum of Three Numbers ===")
+    
+    # Get three numbers from the user
+    num1 = get_number("Enter first number: ")
+    num2 = get_number("Enter second number: ")
+    num3 = get_number("Enter third number: ")
+    
+    # Calculate sum
+    total_sum = num1 + num2 + num3
+    
+    # Display result
+    print(f"The sum of {num1}, {num2}, and {num3} is: {total_sum}")
+
+if __name__ == "__main__":
+    main()
+
+How it works:
+
+get_number() function ensures the user enters a valid number (integer or decimal).
+The program prompts for three numbers.
+It calculates the sum using +.
+The result is displayed in a formatted output.
+
+
+✅ Example Run
+=== Sum of Three Numbers ===
+Enter first number: 5
+Enter second number: 7.5
+Enter third number: 2
+The sum of 5.0, 7.5, and 2.0 is: 14.5
+
+
+If you want, I can also give you a short one-line version without validation for quick use.
+Do you want me to provide that?
